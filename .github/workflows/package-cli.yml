@@ -16,7 +16,7 @@ on:
         description: Release tag to create or update
         required: true
         type: string
-        default: rumahl-package-v0.1.0
+        default: rumahl-package-v0.1.1
       source-ref:
         description: rumahl/rumahl branch, tag or commit to build
         required: true

@@ -7,14 +7,14 @@ this repository keeps its release assets separate from rumahl OS image releases.
 ## Download
 
 Get the binary and checksums from the
-[`rumahl-package-v0.1.0` release](https://github.com/rumahl/rumahl-package/releases/tag/rumahl-package-v0.1.0):
+[`rumahl-package-v0.1.1` release](https://github.com/rumahl/rumahl-package/releases/tag/rumahl-package-v0.1.1):
 
 ```sh
 # Linux x86_64 (use rumahl-package-linux-aarch64 on ARM64)
 curl --fail --location --output rumahl-package-linux-x86_64 \
-  https://github.com/rumahl/rumahl-package/releases/download/rumahl-package-v0.1.0/rumahl-package-linux-x86_64
+  https://github.com/rumahl/rumahl-package/releases/download/rumahl-package-v0.1.1/rumahl-package-linux-x86_64
 curl --fail --location --output SHA256SUMS \
-  https://github.com/rumahl/rumahl-package/releases/download/rumahl-package-v0.1.0/SHA256SUMS
+  https://github.com/rumahl/rumahl-package/releases/download/rumahl-package-v0.1.1/SHA256SUMS
 sha256sum --check SHA256SUMS --ignore-missing
 chmod +x rumahl-package-linux-x86_64
 mv rumahl-package-linux-x86_64 rumahl-package
@@ -52,7 +52,7 @@ for the complete registration, approval, rotation and revocation flow.
 
 Run the `rumahl-package CLI release` workflow with:
 
-- `tag`: the release tag, for example `rumahl-package-v0.1.0`,
+- `tag`: the release tag, for example `rumahl-package-v0.1.1`,
 - `source-ref`: the `rumahl/rumahl` branch, tag or commit to build.
 
 The workflow tests the crate, builds Linux x86_64 and aarch64 binaries, smoke
